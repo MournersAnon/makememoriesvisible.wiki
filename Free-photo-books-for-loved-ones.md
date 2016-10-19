@@ -1,0 +1,2 @@
+Welcome to the makememoriesvisible wiki!
+This wiki is to let you know that having lost my father and my brother within 6 months of one another, I made a decision.  I would like to invite anyone grieving a loved one to send me photos and text. From that I will make a book that you can have printed as a momento, or which you can place on-line on your blog, facebook or similar. All the details can be found at GitHub https://github.com/MournersAnon/makememoriesvisible I look forward to hearing from you! 
